@@ -69,6 +69,8 @@ export default defineNuxtConfig({
     stripeSigningSecret: process.env.NUXT_STRIPE_SIGNING_SECRET ?? '',
     stripeSecret: process.env.NUXT_STRIPE_SECRET,
     brevoKey: process.env.NUXT_BREVO_KEY ?? '',
+    emailProvider: process.env.NUXT_EMAIL_PROVIDER ?? 'brevo',
+    sequenzyApiKey: process.env.NUXT_SEQUENZY_API_KEY ?? '',
   },
 
   // Disable Nuxt devtools
